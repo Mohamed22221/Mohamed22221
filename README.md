@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner-orange.png" alt="Mohamed Hamdy Al Asfar · Senior Frontend Engineer" width="100%">
+  <img src="./profile-banner-blue.png" alt="Mohamed Hamdy Al Asfar · Senior Frontend Engineer" width="100%">
   <p><strong>React · Next.js · TypeScript</strong></p>
   <p>5+ years of experience · Giza, Egypt</p>
   <p>
