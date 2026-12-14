@@ -18,12 +18,10 @@
 </p>
 
 <p>
-  Results-driven Senior Frontend Engineer with over five years of professional experience designing, developing, and optimizing scalable, high-performance web applications using React.js, Next.js, JavaScript, and TypeScript. Specialized in frontend architecture, responsive user interfaces, server-side rendering (SSR), client-side rendering (CSR), Progressive Web Applications (PWA), real-time communication, and performance optimization. Proven expertise across E-commerce, Digital Marketplaces, Online Auctions, EdTech, Professional Consultation Platforms, Real Estate Technology, Restaurant Management Systems, and Digital Agency Solutions. Experienced in building multi-vendor marketplaces, payment integrations, authentication systems, administrative dashboards, live bidding platforms, and multilingual applications.
+Senior Frontend Engineer with 5+ years of experience architecting and scaling high-performance web applications using React.js, Next.js, and TypeScript. Specialized in frontend architecture, SSR/CSR, PWAs, real-time systems (Socket.IO), and optimizing Core Web Vitals and SEO. Proven track record delivering end-to-end solutions—including multi-vendor marketplaces, live bidding platforms, payment gateways (Stripe), and complex dashboards—across E-commerce, EdTech, and Real Estate. Proficient in state management (Redux Toolkit, Zustand, TanStack Query), CI/CD, and leading code quality from requirements to production
 </p>
 
-<p>
-  Strong technical background in Redux Toolkit, Zustand, TanStack Query, RESTful API integration, Socket.IO, Firebase, Stripe, Tailwind CSS, and modern component libraries. Skilled in improving Core Web Vitals, SEO, application security, code maintainability, and user experience. Experienced in Agile development, Git-based workflows, code reviews, CI/CD, and delivering frontend solutions from business requirements through production deployment.
-</p>
+
 
 <a name="projects"></a>
 <h2>🚀 Featured Work</h2>
