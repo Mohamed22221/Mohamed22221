@@ -3,7 +3,9 @@
   <p><strong>React · Next.js · TypeScript</strong></p>
   <p>5+ years of experience · Giza, Egypt</p>
   <p>
-    <a href="https://mohamed22221.github.io/Mohamed22221/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mohamed-al-asfar-94b992219/"><strong>LinkedIn ↗</strong></a>
+    <a href="https://mohamed22221.github.io/Mohamed22221/"><strong>Portfolio ↗</strong></a>
+    &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1cR3aFZac-XUO2-tbEnMdFgNFJeBERHKr/view"><strong>CV ↗</strong></a>
+    &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mohamed-al-asfar-94b992219/"><strong>LinkedIn ↗</strong></a>
     &nbsp;·&nbsp; <a href="mailto:hamdymohame7@gmail.com">hamdymohame7@gmail.com</a>
     &nbsp;·&nbsp; <a href="tel:+201094296267">+20 109 429 6267</a>
   </p>
