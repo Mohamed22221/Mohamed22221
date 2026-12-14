@@ -1,27 +1,135 @@
-<h1 align="center">Hi 👋, I'm Mohamed Hamdy</h1>
-<h3 align="center">Two years experienced React Developer with hands-on experience in identifying web-based user interactions along with designing & implementing highly-responsive user interface components by deploying React concepts. Proficient in translating designs & wireframes into high-quality code, and writing application interface code via Javascript and React.JS workflows. Adept at monitoring & maintaining frontend performance and troubleshooting & debugging the same to bolster overall performance.</h3>
+<div align="center">
+  <h1>Mohamed Hamdy Al Asfar</h1>
+  <h2>Senior Frontend Engineer</h2>
+  <p><strong>React · Next.js · TypeScript</strong></p>
+  <p>5+ years of experience · Giza, Egypt</p>
+  <p>
+    <a href="https://mohamed22221.github.io/Mohamed22221/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mohamed-al-asfar-94b992219/"><strong>LinkedIn ↗</strong></a>
+    &nbsp;·&nbsp; <a href="mailto:hamdymohame7@gmail.com">hamdymohame7@gmail.com</a>
+    &nbsp;·&nbsp; <a href="tel:+201094296267">+20 109 429 6267</a>
+  </p>
+</div>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=mohamed22221&label=Profile%20views&color=0e75b6&style=flat" alt="mohamed22221" /> </p>
-
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mohamed22221" alt="mohamed22221" /></a> </p>
-
-- 🔭 I’m currently working on [Triple-zero](https://mohamed22221.github.io/Triple-zero/)
-
-- 🌱 I’m currently learning **scss**
-
-- 👯 I’m looking to collaborate on [Easy media](https://mohamed22221.github.io/easymedia/)
-
-<h3 align="center">Connect with me:</h3>
 <p align="center">
-<a href="https://codepen.io/your-work/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/your-work/" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/mohamed-al-asfar-94b992219/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mohamed-al-asfar-94b992219/" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=100004250717637" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100004250717637" height="30" width="40" /></a>
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#stack">Tech Stack</a>
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://gulpjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p>
+  I build bilingual marketplaces, customer-facing web apps, and operations dashboards. I design frontend architecture and reusable components, then take features through API integration, code review, and production delivery.
+</p>
 
+<p>
+  I currently lead frontend development for <strong>Doueh</strong>, where I work on live auctions, Arabic RTL interfaces, multi-vendor checkout, and seller tools. I've delivered products with remote teams in Saudi Arabia, Germany, Turkey, and Kuwait.
+</p>
 
+<a name="projects"></a>
+<h2>🚀 Featured Work</h2>
 
+<h3>Doueh · Marketplace and live auctions</h3>
+<p>
+  I lead frontend development for a bilingual Saudi marketplace. I built live bidding and messaging, multi-vendor carts and secure checkout, and a PWA with push notifications. On the seller side, I built role-based dashboards for listings, orders, and sales analytics.
+</p>
+<p>
+  <a href="https://doueh.com/ar"><strong>Doueh Marketplace ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://admin.doueh.com/">Doueh Administration ↗</a><br>
+  <code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Socket.IO</code> <code>Firebase Cloud Messaging</code>
+</p>
 
+<h3>iKnowly Mentors · Booking and performance</h3>
+<p>
+  I built mentor discovery, booking, Stripe payments, and user dashboards for a professional consultation platform. With server-side rendering, code splitting, and caching, I helped reduce application load time by <strong>60%</strong> and improve Core Web Vitals by <strong>25%</strong>.
+</p>
+<p>
+  <a href="https://www.iknowly.com/"><strong>Visit iKnowly ↗</strong></a><br>
+  <code>Next.js</code> <code>TypeScript</code> <code>Stripe</code> <code>REST APIs</code>
+</p>
 
+<h3>More Projects</h3>
+<ul>
+  <li><a href="https://unitededucation.com/"><strong>United Education</strong></a> · Multilingual university admissions and student housing, with search and filtering. <code>Next.js</code> <code>i18next</code></li>
+  <li><a href="https://mishnis.net/"><strong>Mishnis Real Estate</strong></a> · Led frontend development for property search, application workflows, authentication, and a PWA with real-time notifications. <code>Next.js</code> <code>Firebase</code></li>
+  <li><strong>Talabati Dashboard</strong> · Responsive administration screens that help restaurant teams manage operational data and daily workflows.</li>
+</ul>
+
+<a name="experience"></a>
+<h2>💼 Professional Experience</h2>
+
+<details>
+  <summary><strong>LEADERLINE Management Consultancy (LMC)</strong> · Senior Frontend Engineer · Jan 2026 – Present</summary>
+  <p><em>Saudi Arabia · Remote</em></p>
+  <ul>
+    <li>Lead frontend architecture and delivery across Doueh's customer, seller, and administration interfaces.</li>
+    <li>Integrate real-time auction events, payment workflows, and JWT and OTP authentication.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>iKnowly</strong> · Senior Frontend Engineer · May 2024 – Oct 2025</summary>
+  <p><em>Germany · Remote</em></p>
+  <ul>
+    <li>Developed consultation and booking workflows, including authentication, payments, and dashboards.</li>
+    <li>Improved booking and consultation workflow efficiency by <strong>30%</strong>.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>United Education</strong> · Mid-Level Frontend Developer · Oct 2023 – Apr 2024</summary>
+  <p><em>Turkey · Remote</em></p>
+  <ul>
+    <li>Developed multilingual student and administration features, integrated APIs, and used server-side rendering to improve performance.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Easy Media Agency</strong> · Junior Frontend Developer · Mar 2021 – Sep 2023</summary>
+  <p><em>Kuwait · Remote</em></p>
+  <ul>
+    <li>Delivered <strong>8+ React applications</strong>, including customer dashboards and responsive business websites.</li>
+    <li>Integrated REST APIs, JWT authentication, and Redux Toolkit. Improved user engagement by <strong>30%</strong> and page speed by <strong>15%</strong>.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Mostaql</strong> · Freelance Frontend Developer · Started Nov 2020</summary>
+  <p><em>Remote</em></p>
+  <ul>
+    <li>Built responsive React applications, dashboards, and landing pages for freelance clients, maintaining a <strong>5-star client rating</strong>.</li>
+  </ul>
+</details>
+
+<p>🎓 <strong>Bachelor of Commerce</strong> · Ain Shams University · Oct 2020 – Jul 2024</p>
+
+<a name="stack"></a>
+<h2>🛠️ Tech Stack</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,materialui,bootstrap,redux,vite,npm,firebase,nodejs,express,mongodb,git,github,githubactions&amp;perline=7&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,materialui,bootstrap,redux,vite,npm,firebase,nodejs,express,mongodb,git,github,githubactions&amp;perline=7&amp;theme=dark" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, Material UI, Bootstrap, Redux Toolkit, Vite, npm, Firebase, Node.js, Express.js, MongoDB, Git, GitHub, and GitHub Actions">
+  </picture>
+  <br>
+  <img src="https://img.shields.io/badge/React_Native-087EA4?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-1B1F23?style=flat-square&amp;logo=expo&amp;logoColor=white" alt="Expo">
+</p>
+
+<ul>
+  <li><strong>UI and data</strong> · shadcn/ui, Zustand, TanStack Query, REST APIs</li>
+  <li><strong>Real-time and integrations</strong> · Socket.IO, WebSockets, Firebase Cloud Messaging, Stripe</li>
+  <li><strong>Web platform</strong> · Next.js App Router, SSR, PWAs, Core Web Vitals, SEO, i18next, Arabic RTL, CI/CD</li>
+</ul>
+
+<h3>Backend Development</h3>
+<p>I have hands-on experience building REST APIs with <strong>Node.js, Express.js, and MongoDB</strong>, including data models, request validation, authentication, and error handling.</p>
+<ul>
+  <li><a href="https://github.com/Mohamed22221/nodejs-express-starter-api">Courses REST API</a> · Course CRUD endpoints with Mongoose, input validation, and centralized error responses.</li>
+  <li><a href="https://github.com/Mohamed22221/Ecommerce-Nodejs">E-commerce API</a> · Product, category, review, and user routes, with JWT authentication.</li>
+</ul>
+
+<h3>React Native &amp; Expo</h3>
+<p>I build mobile apps with <strong>React Native and Expo</strong>, using reusable components and React Navigation for stack, tab, and drawer navigation.</p>
+<ul>
+  <li><a href="https://github.com/Mohamed22221/advanced-navigation-react-native">Expense Tracker</a> · TypeScript app with recent and all-expenses views, expense management, and stack and tab navigation.</li>
+  <li><a href="https://github.com/Mohamed22221/navigation-react-native">Meals App</a> · Browse meal categories, view recipes, and navigate between screens with a stack and drawer.</li>
+</ul>
